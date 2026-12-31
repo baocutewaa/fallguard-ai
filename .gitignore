@@ -1,0 +1,121 @@
+# =============================================================================
+# Secrets & Environment Variables (never commit real tokens)
+# =============================================================================
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# =============================================================================
+# Python & Virtual Environments
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =============================================================================
+# Frontend (Next.js / Node.js)
+# =============================================================================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =============================================================================
+# Runtime Data, Clips, Snapshots & SQLite (keep directory layout via .gitkeep)
+# =============================================================================
+data/*
+!data/clips/
+data/clips/*
+!data/clips/.gitkeep
+!data/snapshots/
+data/snapshots/*
+!data/snapshots/.gitkeep
+!data/hitl/
+data/hitl/*
+!data/hitl/false_alarms/
+data/hitl/false_alarms/*
+!data/hitl/false_alarms/.gitkeep
+!data/dry_run/
+data/dry_run/*
+!data/dry_run/.gitkeep
+
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# =============================================================================
+# Datasets (never commit raw videos or large cached keypoints)
+# =============================================================================
+datasets/*
+!datasets/raw/
+datasets/raw/*
+!datasets/raw/.gitkeep
+!datasets/keypoints/
+datasets/keypoints/*
+!datasets/keypoints/.gitkeep
+
+# =============================================================================
+# Model Weights & Training Artifacts (download via scripts/download_models.py)
+# =============================================================================
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.engine
+models/*.onnx
+# Uncomment if you choose to track a lightweight (<1 MB) trained temporal model:
+# !models/fall_bigru.onnx
+# !models/fall_tcn.onnx
+
+runs/
+training/checkpoints/
+wandb/
+mlruns/
+
+# =============================================================================
+# Logs, OS & IDE Files
+# =============================================================================
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
